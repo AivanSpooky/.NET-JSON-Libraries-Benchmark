@@ -1,0 +1,6 @@
+@JsonBenchmarkNewtonsoft_HostAddress = http://localhost:5201
+
+GET {{JsonBenchmarkNewtonsoft_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
